@@ -34,6 +34,6 @@ jobs:
           file: Dockerfile
           push: true
           tags: |
-            ghcr.io/${{ steps.vars.outputs.owner_lc }}/theis-history:main
+            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-history:main
             ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-history:v0.0.${{ github.run_number }}
             ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-history:sha-${{ steps.vars.outputs.short_sha }}
