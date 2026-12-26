@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Build the service as in CI and exercise it against a disposable, isolated database.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+job="history-test-$(python3 -c 'import secrets; print(secrets.token_hex(8))')"
+cleanup() {
+  docker rm -f "$job-db" "$job-run" >/dev/null 2>&1 || true
+  docker network rm "$job" >/dev/null 2>&1 || true
+  docker image rm "$job:tests" "$job:service" >/dev/null 2>&1 || true
+}
+trap cleanup EXIT
+docker build --quiet --tag "$job:service" .
+docker build --quiet --tag "$job:tests" --file - . <<EOF
+FROM $job:service
+RUN pip install --no-cache-dir httpx==0.27.2
+COPY tests/test_ownership.py ./test_ownership.py
+CMD ["python", "-m", "unittest", "-v", "test_ownership"]
+EOF
+
+docker network create --internal "$job" >/dev/null
+export POSTGRES_PASSWORD
+POSTGRES_PASSWORD="$(python3 -c 'import secrets; print(secrets.token_hex(24))')"
+export DB_PASSWORD="$POSTGRES_PASSWORD"
+docker run --detach --rm --name "$job-db" --network "$job" --network-alias history-tests-db \
+  --tmpfs /var/lib/postgresql/data -e POSTGRES_PASSWORD -e POSTGRES_USER=history_test \
+  -e POSTGRES_DB=history_test postgres:16-alpine >/dev/null
+for attempt in {1..60}; do
+  if docker exec "$job-db" pg_isready -q -h 127.0.0.1 -U history_test -d history_test; then
+    docker run --rm --name "$job-run" --network "$job" -e DB_PASSWORD -e DB_HOST=history-tests-db \
+      -e DB_PORT=5432 -e DB_USER=history_test -e DB_NAME=history_test "$job:tests"
+    exit 0
+  fi
+  sleep 1
+done
+echo 'Disposable PostgreSQL did not become ready.' >&2
+exit 1
