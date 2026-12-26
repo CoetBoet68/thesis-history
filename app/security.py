@@ -34,6 +34,7 @@ def get_workspace_owner(
     owners: list[str] | None = Header(None, alias="X-Workspace-Owner"),
 ) -> UUID:
     """Only the authenticated bridge can assert the signed-in account."""
+    response.headers["Cache-Control"] = "no-store"
     if owners is None:
         return LEGACY_OWNER
     if len(owners) == 1:

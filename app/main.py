@@ -23,10 +23,15 @@ def initialize_schema(database: Engine) -> None:
         columns = inspect(conn).get_columns("chats")
         owner = next((col for col in columns if col["name"] == "owner_id"), None)
         if owner is None:
-            conn.execute(text(
-                "ALTER TABLE chats ADD COLUMN owner_id UUID NOT NULL DEFAULT :owner"
-            ), {"owner": str(LEGACY_OWNER)})
-        elif owner["nullable"] or not isinstance(owner["type"], Uuid):
+            conn.execute(
+                text("ALTER TABLE chats ADD COLUMN owner_id UUID NOT NULL DEFAULT :owner"),
+                {"owner": str(LEGACY_OWNER)},
+            )
+        elif (
+            owner["nullable"]
+            or not isinstance(owner["type"], Uuid)
+            or owner["default"] != f"'{LEGACY_OWNER}'::uuid"
+        ):
             raise RuntimeError("Unexpected chats.owner_id schema")
         OWNER_INDEX.create(bind=conn, checkfirst=True)
 

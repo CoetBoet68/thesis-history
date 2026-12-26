@@ -50,6 +50,8 @@ class Ownership(unittest.TestCase):
         result = self.client.request(method, path, headers=headers, auth=AUTH, json=data)
         self.assertEqual(result.status_code, status, (method, path))
         self.assertEqual(result.headers.get(OWNER), owner if status < 300 else None)
+        if status < 300:
+            self.assertEqual(result.headers["Cache-Control"], "no-store")
         if status != 204:
             return result.json()
 
@@ -99,6 +101,8 @@ class Ownership(unittest.TestCase):
                 with self.subTest(method=method, url=url, owner=stranger):
                     self.assertEqual(self.call(stranger, method, url, 404, data), missing)
         self.assertEqual(self.call(alice, "GET", path), before)
+        for verb in ("GET", "PATCH", "DELETE"):
+            self.call(bob, verb, f"{messages}/{added['id']}", 404)
         initialize_schema(engine)  # Restarting must never reassign new accounts' data.
         renamed = self.call(alice, "PATCH", path, 200, {"name": "Renamed", "owner_id": bob})
         self.assertEqual(renamed["name"], "Renamed")
@@ -150,3 +154,14 @@ class Ownership(unittest.TestCase):
                 "INSERT INTO chats(name) VALUES ('Fresh') RETURNING owner_id"
             ).scalar_one()
         self.assertEqual(str(owner), LEGACY)
+
+    def test_conflicting_schema_is_never_reassigned(self):
+        with engine.begin() as conn:
+            conn.exec_driver_sql("CREATE SCHEMA incompatible")
+        db = create_engine(engine.url, connect_args={"options": "-c search_path=incompatible"})
+        self.addCleanup(db.dispose)
+        initialize_schema(db)
+        with db.begin() as conn:
+            conn.exec_driver_sql("ALTER TABLE chats ALTER COLUMN owner_id DROP DEFAULT")
+        with self.assertRaisesRegex(RuntimeError, "Unexpected chats.owner_id schema"):
+            initialize_schema(db)
