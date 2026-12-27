@@ -4,30 +4,53 @@ import os
 from dataclasses import dataclass
 
 from dotenv import load_dotenv
+from sqlalchemy.engine import URL
 
 load_dotenv()
 
 
-@dataclass
+def _required(name: str) -> str:
+    value = os.getenv(name)
+    if not value or not value.strip():
+        raise RuntimeError(f"Missing required setting: {name}")
+    return value
+
+
+@dataclass(repr=False)
 class Settings:
-    db_host: str = os.getenv("DB_HOST", "127.0.0.1")
-    db_port: int = int(os.getenv("DB_PORT", "5432"))
-    db_name: str = os.getenv("DB_NAME", "assistant_db")
-    db_user: str = os.getenv("DB_USER", "admin")
-    db_password: str = os.getenv("DB_PASSWORD", "password")
+    db_host: str
+    db_port: int
+    db_name: str
+    db_user: str
+    db_password: str
+    basic_auth_user: str
+    basic_auth_password: str
+    app_name: str
 
-    basic_auth_user: str = os.getenv("BASIC_AUTH_USER", "thesis")
-    basic_auth_password: str = os.getenv("BASIC_AUTH_PASSWORD", "change_me")
-
-    app_name: str = os.getenv("APP_NAME", "chat-history-service")
+    @classmethod
+    def from_env(cls) -> Settings:
+        return cls(
+            db_host=_required("DB_HOST"),
+            db_port=int(os.getenv("DB_PORT", "5432")),
+            db_name=_required("DB_NAME"),
+            db_user=_required("DB_USER"),
+            db_password=_required("DB_PASSWORD"),
+            basic_auth_user=_required("BASIC_AUTH_USER"),
+            basic_auth_password=_required("BASIC_AUTH_PASSWORD"),
+            app_name=os.getenv("APP_NAME", "chat-history-service"),
+        )
 
     @property
-    def database_url(self) -> str:
-        # If you have crazy characters in password, URL-encode it.
-        return (
-            f"postgresql+psycopg2://{self.db_user}:{self.db_password}"
-            f"@{self.db_host}:{self.db_port}/{self.db_name}"
+    def database_url(self) -> URL:
+        # Keep credentials separate from URL options. libpq reads PGSSLMODE and PGSSLROOTCERT.
+        return URL.create(
+            "postgresql+psycopg2",
+            username=self.db_user,
+            password=self.db_password,
+            host=self.db_host,
+            port=self.db_port,
+            database=self.db_name,
         )
 
 
-settings = Settings()
+settings = Settings.from_env()

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from secrets import compare_digest
 from typing import Annotated
 from uuid import UUID
 
@@ -16,10 +17,9 @@ def get_current_user(credentials: HTTPBasicCredentials = Depends(security)) -> s
     correct_username = settings.basic_auth_user
     correct_password = settings.basic_auth_password
 
-    if (
-        credentials.username != correct_username
-        or credentials.password != correct_password
-    ):
+    username_ok = compare_digest(credentials.username.encode(), correct_username.encode())
+    password_ok = compare_digest(credentials.password.encode(), correct_password.encode())
+    if not (username_ok and password_ok):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid authentication credentials",
