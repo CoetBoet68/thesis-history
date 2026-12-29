@@ -1,0 +1,902 @@
+[
+  {
+    "group": "group",
+    "form": 4,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Break those down by status for me.",
+    "arg": "first",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 1,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Can we look at the second item?",
+    "arg": "second",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 1,
+    "variant": 4,
+    "seed": "What is the status of KAN-37?",
+    "q": "What did people say on that ticket?",
+    "arg": "KAN-37",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 3,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "I'd like to see the first one.",
+    "arg": "first",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 1,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Can we look at the fifth item?",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 2,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Could you split that list by status?",
+    "arg": "first",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 4,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Bring up the second task on that list.",
+    "arg": "second",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 4,
+    "variant": 0,
+    "seed": "Comment on thesis-bert that we should review the changes",
+    "q": "The number is 1.",
+    "arg": "thesis-bert",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 1,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "How many of those are in each status?",
+    "arg": "fourth",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 2,
+    "variant": 0,
+    "seed": "What is the status of KAN-38?",
+    "q": "Can we see the comments on it?",
+    "arg": "KAN-38",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 4,
+    "variant": 4,
+    "seed": "What is the status of KAN-52?",
+    "q": "Read the comments for that issue.",
+    "arg": "KAN-52",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 1,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Can we look at the third item?",
+    "arg": "third",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 3,
+    "variant": 2,
+    "seed": "What is the status of KAN-45?",
+    "q": "Show its comments, please.",
+    "arg": "KAN-45",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 3,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Group these tasks by their status.",
+    "arg": "fourth",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 3,
+    "variant": 1,
+    "seed": "Comment on thesis-api that we should review the changes",
+    "q": "Use pull request #1 please",
+    "arg": "thesis-api",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 2,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Could you split that list by status?",
+    "arg": "third",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 2,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Could you split that list by status?",
+    "arg": "fourth",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 0,
+    "variant": 3,
+    "seed": "Comment on thesis-llm that we should review the changes",
+    "q": "PR#1",
+    "arg": "thesis-llm",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 4,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Bring up the fourth task on that list.",
+    "arg": "fourth",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 0,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Group them by status",
+    "arg": "third",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 4,
+    "variant": 3,
+    "seed": "What is the status of KAN-51?",
+    "q": "Read the comments for that issue.",
+    "arg": "KAN-51",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 3,
+    "variant": 1,
+    "seed": "What is the status of KAN-44?",
+    "q": "Show its comments, please.",
+    "arg": "KAN-44",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 1,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "How many of those are in each status?",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 3,
+    "variant": 4,
+    "seed": "Comment on thesis-mappers that we should review the changes",
+    "q": "Use pull request #1 please",
+    "arg": "thesis-mappers",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 0,
+    "variant": 2,
+    "seed": "What is the status of KAN-30?",
+    "q": "Read its comments",
+    "arg": "KAN-30",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 0,
+    "variant": 0,
+    "seed": "Comment on thesis-bert that we should review the changes",
+    "q": "PR#1",
+    "arg": "thesis-bert",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 1,
+    "variant": 1,
+    "seed": "What is the status of KAN-34?",
+    "q": "What did people say on that ticket?",
+    "arg": "KAN-34",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 3,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Group these tasks by their status.",
+    "arg": "third",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 2,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Open the fifth issue please",
+    "arg": "fifth",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 3,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "I'd like to see the fifth one.",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 1,
+    "variant": 0,
+    "seed": "What is the status of KAN-33?",
+    "q": "What did people say on that ticket?",
+    "arg": "KAN-33",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 1,
+    "variant": 2,
+    "seed": "What is the status of KAN-35?",
+    "q": "What did people say on that ticket?",
+    "arg": "KAN-35",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 3,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Group these tasks by their status.",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 4,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Bring up the third task on that list.",
+    "arg": "third",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 1,
+    "variant": 0,
+    "seed": "Comment on thesis-bert that we should review the changes",
+    "q": "I meant pull request number 1.",
+    "arg": "thesis-bert",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 0,
+    "variant": 1,
+    "seed": "Comment on thesis-api that we should review the changes",
+    "q": "PR#1",
+    "arg": "thesis-api",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 2,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Open the second issue please",
+    "arg": "second",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 0,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Group them by status",
+    "arg": "fourth",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 0,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Show the fourth one",
+    "arg": "fourth",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 1,
+    "variant": 2,
+    "seed": "Comment on thesis-fe that we should review the changes",
+    "q": "I meant pull request number 1.",
+    "arg": "thesis-fe",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 4,
+    "variant": 1,
+    "seed": "Comment on thesis-api that we should review the changes",
+    "q": "The number is 1.",
+    "arg": "thesis-api",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 4,
+    "variant": 4,
+    "seed": "Comment on thesis-mappers that we should review the changes",
+    "q": "The number is 1.",
+    "arg": "thesis-mappers",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 4,
+    "variant": 2,
+    "seed": "What is the status of KAN-50?",
+    "q": "Read the comments for that issue.",
+    "arg": "KAN-50",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 1,
+    "variant": 1,
+    "seed": "Comment on thesis-api that we should review the changes",
+    "q": "I meant pull request number 1.",
+    "arg": "thesis-api",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 0,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Show the second one",
+    "arg": "second",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 1,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "How many of those are in each status?",
+    "arg": "first",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 2,
+    "variant": 1,
+    "seed": "What is the status of KAN-39?",
+    "q": "Can we see the comments on it?",
+    "arg": "KAN-39",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 4,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Break those down by status for me.",
+    "arg": "second",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 3,
+    "variant": 4,
+    "seed": "What is the status of KAN-47?",
+    "q": "Show its comments, please.",
+    "arg": "KAN-47",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 0,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Show the first one",
+    "arg": "first",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 3,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Group these tasks by their status.",
+    "arg": "first",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 2,
+    "variant": 1,
+    "seed": "Comment on thesis-api that we should review the changes",
+    "q": "It's PR #1.",
+    "arg": "thesis-api",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 3,
+    "variant": 0,
+    "seed": "What is the status of KAN-43?",
+    "q": "Show its comments, please.",
+    "arg": "KAN-43",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 3,
+    "variant": 3,
+    "seed": "Comment on thesis-llm that we should review the changes",
+    "q": "Use pull request #1 please",
+    "arg": "thesis-llm",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 2,
+    "variant": 3,
+    "seed": "Comment on thesis-llm that we should review the changes",
+    "q": "It's PR #1.",
+    "arg": "thesis-llm",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 2,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Could you split that list by status?",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 1,
+    "variant": 3,
+    "seed": "Comment on thesis-llm that we should review the changes",
+    "q": "I meant pull request number 1.",
+    "arg": "thesis-llm",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 1,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Can we look at the fourth item?",
+    "arg": "fourth",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 1,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "How many of those are in each status?",
+    "arg": "second",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 0,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Group them by status",
+    "arg": "first",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 0,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Show the third one",
+    "arg": "third",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 0,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Show the fifth one",
+    "arg": "fifth",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 4,
+    "variant": 3,
+    "seed": "Comment on thesis-llm that we should review the changes",
+    "q": "The number is 1.",
+    "arg": "thesis-llm",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 0,
+    "variant": 1,
+    "seed": "What is the status of KAN-29?",
+    "q": "Read its comments",
+    "arg": "KAN-29",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 2,
+    "variant": 3,
+    "seed": "What is the status of KAN-41?",
+    "q": "Can we see the comments on it?",
+    "arg": "KAN-41",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 3,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "I'd like to see the second one.",
+    "arg": "second",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 2,
+    "variant": 2,
+    "seed": "Comment on thesis-fe that we should review the changes",
+    "q": "It's PR #1.",
+    "arg": "thesis-fe",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 4,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Bring up the fifth task on that list.",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 1,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Can we look at the first item?",
+    "arg": "first",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 2,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Could you split that list by status?",
+    "arg": "second",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 3,
+    "variant": 0,
+    "seed": "Comment on thesis-bert that we should review the changes",
+    "q": "Use pull request #1 please",
+    "arg": "thesis-bert",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 1,
+    "variant": 4,
+    "seed": "Comment on thesis-mappers that we should review the changes",
+    "q": "I meant pull request number 1.",
+    "arg": "thesis-mappers",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 2,
+    "variant": 2,
+    "seed": "What is the status of KAN-40?",
+    "q": "Can we see the comments on it?",
+    "arg": "KAN-40",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 0,
+    "variant": 0,
+    "seed": "What is the status of KAN-28?",
+    "q": "Read its comments",
+    "arg": "KAN-28",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 4,
+    "variant": 0,
+    "seed": "What is the status of KAN-48?",
+    "q": "Read the comments for that issue.",
+    "arg": "KAN-48",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 4,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Break those down by status for me.",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 4,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Break those down by status for me.",
+    "arg": "third",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 1,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "How many of those are in each status?",
+    "arg": "third",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 2,
+    "variant": 4,
+    "seed": "Comment on thesis-mappers that we should review the changes",
+    "q": "It's PR #1.",
+    "arg": "thesis-mappers",
+    "empty_first": false
+  },
+  {
+    "group": "comments",
+    "form": 3,
+    "variant": 3,
+    "seed": "What is the status of KAN-46?",
+    "q": "Show its comments, please.",
+    "arg": "KAN-46",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 2,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Open the first issue please",
+    "arg": "first",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 0,
+    "variant": 4,
+    "seed": "Get the list of Jira tasks for this project.",
+    "q": "Group them by status",
+    "arg": "fifth",
+    "empty_first": true
+  },
+  {
+    "group": "draft",
+    "form": 4,
+    "variant": 2,
+    "seed": "Comment on thesis-fe that we should review the changes",
+    "q": "The number is 1.",
+    "arg": "thesis-fe",
+    "empty_first": true
+  },
+  {
+    "group": "group",
+    "form": 4,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Break those down by status for me.",
+    "arg": "fourth",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 0,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Group them by status",
+    "arg": "second",
+    "empty_first": false
+  },
+  {
+    "group": "group",
+    "form": 3,
+    "variant": 1,
+    "seed": "Can you list the Jira tasks?",
+    "q": "Group these tasks by their status.",
+    "arg": "second",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 0,
+    "variant": 4,
+    "seed": "Comment on thesis-mappers that we should review the changes",
+    "q": "PR#1",
+    "arg": "thesis-mappers",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 3,
+    "variant": 2,
+    "seed": "Comment on thesis-fe that we should review the changes",
+    "q": "Use pull request #1 please",
+    "arg": "thesis-fe",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 2,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "Open the fourth issue please",
+    "arg": "fourth",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 2,
+    "variant": 0,
+    "seed": "Comment on thesis-bert that we should review the changes",
+    "q": "It's PR #1.",
+    "arg": "thesis-bert",
+    "empty_first": false
+  },
+  {
+    "group": "draft",
+    "form": 0,
+    "variant": 2,
+    "seed": "Comment on thesis-fe that we should review the changes",
+    "q": "PR#1",
+    "arg": "thesis-fe",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 0,
+    "variant": 3,
+    "seed": "What is the status of KAN-31?",
+    "q": "Read its comments",
+    "arg": "KAN-31",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 3,
+    "variant": 3,
+    "seed": "Which tasks are in Jira?",
+    "q": "I'd like to see the fourth one.",
+    "arg": "fourth",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 2,
+    "variant": 4,
+    "seed": "What is the status of KAN-42?",
+    "q": "Can we see the comments on it?",
+    "arg": "KAN-42",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 4,
+    "variant": 1,
+    "seed": "What is the status of KAN-49?",
+    "q": "Read the comments for that issue.",
+    "arg": "KAN-49",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 1,
+    "variant": 3,
+    "seed": "What is the status of KAN-36?",
+    "q": "What did people say on that ticket?",
+    "arg": "KAN-36",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 3,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "I'd like to see the third one.",
+    "arg": "third",
+    "empty_first": true
+  },
+  {
+    "group": "comments",
+    "form": 0,
+    "variant": 4,
+    "seed": "What is the status of KAN-32?",
+    "q": "Read its comments",
+    "arg": "KAN-32",
+    "empty_first": true
+  },
+  {
+    "group": "select",
+    "form": 2,
+    "variant": 2,
+    "seed": "Show me our Jira tasks.",
+    "q": "Open the third issue please",
+    "arg": "third",
+    "empty_first": false
+  },
+  {
+    "group": "select",
+    "form": 4,
+    "variant": 0,
+    "seed": "List Jira tasks",
+    "q": "Bring up the first task on that list.",
+    "arg": "first",
+    "empty_first": true
+  }
+]
